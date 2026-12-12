@@ -105,7 +105,7 @@
     "default_width": 370.0,
     "dock": "right",
     "indent_size": 20,
-    "hide_root": true,
+    "hide_root": false,
     "button": true,
     "file_icons": true,
     "git_status": true,
